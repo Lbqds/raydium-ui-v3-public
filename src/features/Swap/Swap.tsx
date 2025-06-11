@@ -30,6 +30,7 @@ import TokenAvatarPair from '@/components/TokenAvatarPair'
 import SwapIcon from '@/icons/misc/SwapIcon'
 import dayjs from 'dayjs'
 import useRefreshEpochInfo from '@/hooks/app/useRefreshEpochInfo'
+import { TVChart } from '@/components/TVChart'
 
 export default function Swap() {
   // const { inputMint: cacheInput, outputMint: cacheOutput } = getSwapPairCache()
@@ -224,6 +225,7 @@ export default function Swap() {
                 </Text>
               </HStack>
             </HStack>
+            <TVChart baseToken="So11111111111111111111111111111111111111112" quoteToken="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v" />
             {/*<TVChart
               id="swap-tv-chart"
               height="100%"
