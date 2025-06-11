@@ -221,7 +221,7 @@ export default function Swap() {
                   <SwapIcon />
                 </Box>
                 <Text fontSize="sm" color={colors.textTertiary}>
-                  {dayjs().utc().format('YY/MM/DD HH:MM')}
+                  {dayjs().local().format('YY/MM/DD HH:MM')}
                 </Text>
               </HStack>
             </HStack>
