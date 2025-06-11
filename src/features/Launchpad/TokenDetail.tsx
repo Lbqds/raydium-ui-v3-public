@@ -27,7 +27,7 @@ import { formatCurrency } from '@/utils/numberish/formatter'
 import useTokenPrice from '@/hooks/token/useTokenPrice'
 import Decimal from 'decimal.js'
 import { createTimeDiff, useReferrerQuery } from './utils'
-import { addPoolListener, removePoolListener } from '@/components/TradingView/streaming'
+// import { addPoolListener, removePoolListener } from '@/components/TradingView/streaming'
 import NextLink from 'next/link'
 import { wsolToSolToken } from '@/utils/token'
 import { ToLaunchPadConfig } from '@/hooks/launchpad/utils'
@@ -293,8 +293,8 @@ const TokenDetail = () => {
   useEffect(() => {
     if (!poolId) return
     const cbk = (data: LaunchpadPoolInfo) => setPoolState(data.status)
-    addPoolListener(poolId, cbk)
-    return () => removePoolListener(poolId, cbk)
+    // addPoolListener(poolId, cbk)
+    // return () => removePoolListener(poolId, cbk)
   }, [poolId])
 
   const handleHideGraduatedBanner = useCallback(
