@@ -3,7 +3,7 @@ import { useRouter } from 'next/router'
 import { Box, Grid, GridItem, Flex, Text, Button, Avatar, Link, useColorMode, useToast, Image } from '@chakra-ui/react'
 import { Trans, useTranslation } from 'react-i18next'
 import { colors } from '@/theme/cssVariables/colors'
-import TVChart from '@/components/TradingView/TVChart'
+// import TVChart from '@/components/TradingView/TVChart'
 import ChevronLeftIcon from '@/icons/misc/ChevronLeftIcon'
 import CommentIcon from '@/icons/misc/CommentIcon'
 import Tabs from '@/components/Tabs'
@@ -483,6 +483,7 @@ const TokenDetail = () => {
           </Flex>
         )}
       </GridItem>
+      {/*
       <GridItem gridArea="chart">
         <TVChart
           poolId={isLanded && mintInfo ? `${mintInfo.mint}_${mintB}` : poolId}
@@ -493,6 +494,7 @@ const TokenDetail = () => {
           needRefresh={needCheckMint}
         />
       </GridItem>
+      */}
       <GridItem
         gridArea="tabs"
         background={isMobile ? 'transparent' : isLight ? '#F5F8FF' : '#ABC4FF0A'}
